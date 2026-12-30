@@ -1,5 +1,5 @@
 
-name: Nfc tools iOS IPA Builder
+name: Universial iOS IPA Builder
 
 on:
   workflow_dispatch:
